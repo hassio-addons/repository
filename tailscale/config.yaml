@@ -1,5 +1,5 @@
 name: Tailscale
-version: 0.31.1
+version: 0.32.0
 slug: tailscale
 description: Zero config VPN for building secure networks
 url: https://github.com/hassio-addons/app-tailscale
@@ -84,8 +84,8 @@ schema:
   share_homeassistant: list(disabled|serve|funnel)
   share_on_port: match(^(?:443|8443|10000)$)
   services:
-  - name: match(^svc:[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$)
-    target: match(^(?:https?|https\+insecure|tcp)://127\.0\.0\.1:([1-9]\d{0,3}|[1-5]\d{4}|6[0-4]\d{3}|65[0-4]\d{2}|655[0-2]\d|6553[0-5])$)
+  - name: match(^svc:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$)
+    target: match(^(?:https?|https\+insecure|tcp)://(?:(?:[a-zA-Z\d](?:[a-zA-Z\d-]{0,61}[a-zA-Z\d])?\.)*(?![\d]+\.?:)[a-zA-Z\d](?:[a-zA-Z\d-]{0,61}[a-zA-Z\d])?\.?|(?:(?:25[0-5]|(?:2[0-4]|1\d|[1-9]?)\d)\.){3}(?:25[0-5]|(?:2[0-4]|1\d|[1-9]?)\d)|\[[a-fA-F\d.:]+:[a-fA-F\d.:]+\]):(?:[1-9]\d{0,3}|[1-5]\d{4}|6[0-4]\d{3}|65[0-4]\d{2}|655[0-2]\d|6553[0-5])$)
     protocol: list(http|https|tcp|tls-terminated-tcp)
     port: port
     path: match(^/.*$)?
