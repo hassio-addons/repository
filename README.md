@@ -700,10 +700,10 @@ SOFTWARE.
 [addon-doc-example]: https://github.com/hassio-addons/app-example/blob/v14.0.1/README.md
 [example-issue]: https://github.com/hassio-addons/app-example/issues
 [example-version-shield]: https://img.shields.io/badge/version-v14.0.1-blue.svg
-[addon-ftp]: https://github.com/hassio-addons/app-ftp/tree/v7.0.0
-[addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/v7.0.0/README.md
+[addon-ftp]: https://github.com/hassio-addons/app-ftp/tree/v7.1.0
+[addon-doc-ftp]: https://github.com/hassio-addons/app-ftp/blob/v7.1.0/README.md
 [ftp-issue]: https://github.com/hassio-addons/app-ftp/issues
-[ftp-version-shield]: https://img.shields.io/badge/version-v7.0.0-blue.svg
+[ftp-version-shield]: https://img.shields.io/badge/version-v7.1.0-blue.svg
 [addon-file-explorer]: https://github.com/hassio-addons/app-file-explorer/tree/v0.1.0
 [addon-doc-file-explorer]: https://github.com/hassio-addons/app-file-explorer/blob/v0.1.0/README.md
 [file-explorer-issue]: https://github.com/hassio-addons/app-file-explorer/issues
