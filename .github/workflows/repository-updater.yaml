@@ -28,10 +28,10 @@ jobs:
           nodetail: true
           username: ${{ github.event.client_payload.name }}
           avatar_url: |
-            https://raw.githubusercontent.com/${{ github.repository }}/master/${{ github.event.client_payload.addon }}/icon.png
+            https://raw.githubusercontent.com/${{ github.repository }}/master/${{ github.event.client_payload.app }}/icon.png
           title: ":arrow_up: ${{ github.event.client_payload.name }} ${{ github.event.client_payload.version }}"
           image: |
-            https://raw.githubusercontent.com/${{ github.repository }}/master/${{ github.event.client_payload.addon }}/logo.png
+            https://raw.githubusercontent.com/${{ github.repository }}/master/${{ github.event.client_payload.app }}/logo.png
           description: |
             A new version of the ${{ github.event.client_payload.name }} app has been published.
 
