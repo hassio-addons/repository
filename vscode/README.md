@@ -17,9 +17,10 @@ into the Home Assistant frontend UI.
 Visual Studio Code runs as a remote server using `code-server`, and is a
 fully fledged VSCode experience.
 
-The app has the Home Assistant, MDI icons and YAML extensions pre-installed
-and pre-configured right out of the box. This means that auto-completion works
-instantly, without the need for configuring anything.
+The app has the [Spook][spook] and YAML extensions pre-installed and
+pre-configured right out of the box. With the Spook integration installed in
+Home Assistant, auto-completion knows your own entities, areas, actions and
+icons.
 
 ![Studio Code Server in the Home Assistant Frontend][screenshot]
 
@@ -29,6 +30,7 @@ instantly, without the need for configuring anything.
 [patreon-shield]: https://frenck.dev/wp-content/uploads/2019/12/patreon.png
 [patreon]: https://www.patreon.com/frenck
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
-[release-shield]: https://img.shields.io/badge/version-v7.2.0-blue.svg
-[release]: https://github.com/hassio-addons/app-vscode/tree/v7.2.0
+[release-shield]: https://img.shields.io/badge/version-v8.0.0-blue.svg
+[release]: https://github.com/hassio-addons/app-vscode/tree/v8.0.0
 [screenshot]: https://github.com/hassio-addons/app-vscode/raw/main/images/screenshot.png
+[spook]: https://spook.boo

@@ -1,5 +1,5 @@
 name: Studio Code Server
-version: 7.2.0
+version: 8.0.0
 slug: vscode
 description: Fully featured Visual Studio Code (VSCode) experience integrated in the
   Home Assistant frontend
@@ -14,6 +14,8 @@ arch:
 - aarch64
 - amd64
 uart: true
+privileged:
+- NET_RAW
 hassio_api: true
 hassio_role: manager
 homeassistant_api: true

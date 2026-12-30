@@ -5,9 +5,10 @@ gives you a Visual Studio Code experience straight from the browser. It allows
 you to edit your Home Assistant configuration directly from your web browser,
 directly from within the Home Assistant frontend.
 
-The app has the Home Assistant, MDI icons and YAML extensions pre-installed
-and pre-configured right out of the box. This means that auto-completion works
-instantly, without the need for configuring anything.
+The app has the [Spook][spook] and YAML extensions pre-installed and
+pre-configured right out of the box. With the Spook integration installed in
+Home Assistant, auto-completion knows your own entities, areas, actions and
+icons.
 
 ## Installation
 
@@ -160,6 +161,12 @@ packages:
   the entire filesystem, resulting in excessive CPU and memory usage. Always
   use `/config` (the default) or another specific directory. The app will
   prevent startup if the root directory is configured as the workspace.
+- Workspace Trust of VS Code is turned off, as the app is made to edit your own
+  configuration. Every folder you open in the app is trusted, so only open
+  folders with content you trust.
+- When your browser is disconnected for more than 10 minutes, for example
+  because your computer was asleep, you may have to reload the window. The app
+  cleans up closed sessions after that time to free up memory.
 - "Visual Studio Code is unable to watch for file changes in this large
   workspace" (error ENOSPC)
 
@@ -244,3 +251,4 @@ SOFTWARE.
 [reddit]: https://reddit.com/r/homeassistant
 [releases]: https://github.com/hassio-addons/app-vscode/releases
 [semver]: https://semver.org/spec/v2.0.0
+[spook]: https://spook.boo
