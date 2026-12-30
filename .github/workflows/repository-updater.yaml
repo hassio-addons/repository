@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   workflows:
-    uses: hassio-addons/workflows/.github/workflows/repository-updater.yaml@adec4b96071354cc44924a6ef9975ff60cf9ddd9 # v5.0.0
+    uses: hassio-addons/workflows/.github/workflows/repository-updater.yaml@4846a7b2df6632845f3be49d98aa638546d99d89 # v5.0.1
     secrets:
       UPDATER_TOKEN: ${{ secrets.UPDATER_TOKEN }}
 
