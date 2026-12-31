@@ -1,0 +1,12 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Ideas and feature requests
+    url: https://github.com/hassio-addons/repository/discussions/new?category=add-on-ideas
+    about: Suggest something new, or something that could be better, in our discussions.
+  - name: 💬 Questions and help
+    url: https://community.home-assistant.io
+    about: Not sure if it is a bug, or need help? Ask the Home Assistant community.
+  - name: 💬 Chat on Discord
+    url: https://discord.me/hassioaddons
+    about: Talk with us and other users in the Home Assistant Community Apps chat.

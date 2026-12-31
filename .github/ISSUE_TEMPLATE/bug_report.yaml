@@ -1,0 +1,71 @@
+---
+name: 🐛 Something is not working
+description: Report a problem, so we can fix it.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! ❤️
+
+        Please check first if you have the latest version, and if someone else has already reported the same problem.
+
+        **Everything you fill in here is public.** Please leave out passwords, tokens and other private details.
+
+        Found a security problem? Then please don't report it here, but use "Report a vulnerability" on the Security tab of this repository.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is the problem?
+      description: What happens, and what did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps to take, starting from a working situation if you can. Did it work before, and what changed since?
+      placeholder: |
+        1. Go to...
+        2. Select...
+        3. See that...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You can find it on the page of the app in Home Assistant, under Settings > Apps.
+      placeholder: 1.2.3
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Copy it from the Log tab of the app, from the moment it starts. No need to format it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Configuration
+      description: Go to the Configuration tab of the app, and select "Edit in YAML" from the menu in the top right corner of the options.
+      render: yaml
+    validations:
+      required: false
+  - type: textarea
+    id: system
+    attributes:
+      label: System information
+      description: In Home Assistant, go to Settings > System > Repairs, select "System information" from the menu in the top right corner, and copy it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: additional-information
+    attributes:
+      label: Anything else?
+      description: For example screenshots, or something you have already tried.
+    validations:
+      required: false
