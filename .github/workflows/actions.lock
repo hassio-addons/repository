@@ -7,10 +7,10 @@ workflows:
     '.github/workflows/lint.yaml': []
     '.github/workflows/pr-labels.yaml': []
     '.github/workflows/repository-updater.yaml':
-        - 'sarisia/actions-status-discord@v1.17.1'
+        - 'sarisia/actions-status-discord@v1.17.2'
 dependencies:
-    'sarisia/actions-status-discord@v1.17.1':
-        ref: 'v1.17.1'
-        commit: 'sha1-6503b7955d5dbd166d3800b17ebdb5e0cb965443'
+    'sarisia/actions-status-discord@v1.17.2':
+        ref: 'v1.17.2'
+        commit: 'sha1-da3c53c4484cdaacd5faae5a4825243796691e2b'
         owner_id: 33576079
         repo_id: 223527028
